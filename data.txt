@@ -1,8 +1,6 @@
 
 
 
-#huybot
-b6rcdewwnbcmaiwc:120
 
 #GiaBao
 29bf61b4:120
